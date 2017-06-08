@@ -46,4 +46,4 @@ Now we can try if there is communication between the 3 topologies, on a new shel
 > curl http://localhost:8187/restconf/config/Context/_topology/	
 
 We need to be careful and look in the TMx.xml (netphony-topology\src\main\sample-config-files) files the IP and port that we defined in the XML files, adding the following tags along with the TAPI listening port:
-> <TAPI> </TAPI>
+> `<TAPI> </TAPI>`
