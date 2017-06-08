@@ -25,6 +25,7 @@ In order to try the BGP-LS plugin we will use the already configured scenario Tr
 
 The XML topology descriptor for the PCE is located in:
 > /usr/local/nodeConfig/topología.xml (There are more topologies here).
+
 Also, the topology XML of the scenario is located in:
 > /home/tid/scenarios/TriangleSSON_B/nodeConfig/topología.xml
 
